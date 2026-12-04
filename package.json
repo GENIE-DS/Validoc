@@ -1,0 +1,13 @@
+{
+  "name": "validoc",
+  "private": true,
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "dev:api": "npm -w @validoc/server run dev:api",
+    "dev:worker": "npm -w @validoc/server run dev:worker",
+    "dev:web": "npm -w @validoc/web run dev",
+    "seed": "npm -w @validoc/server run seed",
+    "test": "npm -w @validoc/server test",
+    "build": "npm -w @validoc/web run build && npm -w @validoc/server run typecheck"
+  }
+}
